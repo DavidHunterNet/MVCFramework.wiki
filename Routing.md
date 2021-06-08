@@ -68,6 +68,18 @@ $router->resolve( String $method, String $host, String $path );
 
 It takes the method, host, and path as strings for the route you wish to resolve. Resolving finds a route based on the parameters provided and returns its callback if found.
 
+An attempt will be made to resolve to an error route automatically upon failure.
+
+### Resolving Errors
+
+This effectively does the same as resolving a normal route, but resolves it to the error route defined for the provided parameters without executing it.
+
+```php
+$router->resolveError( String $code, String $method, String $host, String $base_path );
+```
+
+The only supported code currently is `notfound` with more on the roadmap.
+
 ## Continue Reading
 
 Learn how to make a controller to use with this route in the section on Controllers.

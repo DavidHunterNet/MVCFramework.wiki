@@ -28,7 +28,9 @@ Lastly `array $callback` is an array containing the controller instance as the f
 $router->add( "GET", "www.domain.com", "/", array( $mainController, "frontPage" ) );
 ```
 
-**UPDATE:** As of commit `3dcfcee76d2006b98640376c5b6b6c63c63e2ca0`, you can provide an array of Strings as the hostname whenever a route should apply to multiple hostnames/domains instead of providing a String for a single hostname. Both ways are accepted.
+#### UPDATE
+
+As of commit `3dcfcee76d2006b98640376c5b6b6c63c63e2ca0`, you can provide an array of Strings as the hostname whenever a route should apply to multiple hostnames/domains instead of providing a String for a single hostname. Both ways are accepted.
 
 ```php
 $router->add( "GET", array( "domain.com", "www.domain.com" ), "/", array( $mainController, "frontPage" ) );

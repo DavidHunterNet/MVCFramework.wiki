@@ -11,12 +11,12 @@ How you choose to do this is up to you. Either add them all in the same file (`i
 When creating a route, use the Router's `add()` method with the following syntax.
 
 ```php
-$router->add( String $method, String $hostname, String $path, array $callback );
+$router->add( String $method, $hostname, String $path, array $callback );
 ```
 
 The first parameter `String $method` is a string containing either `GET`, `POST`, etc.
 
-Second parameter `String $hostname` is a string containing the hostname or domain name the request applies to.
+Second parameter `$hostname` is either a string or an array containing the hostname(s)/domain(s) the request applies to.
 
 Third `String $path` is a string containing the path (e.g. `/something` or `something` as the leading and trailing slashes are optional). For the initial front page, use a slash on its own or an empty string.
 
